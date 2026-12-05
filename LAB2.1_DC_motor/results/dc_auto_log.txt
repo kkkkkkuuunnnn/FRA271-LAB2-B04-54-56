@@ -1,0 +1,25 @@
+E1_offset_r1: f = 20000 Hz, T = 12.0 s ... 12001 samples, wall 12.3 s
+E5_r1_f1000: f = 1000 Hz, T = 14.0 s ... 14001 samples, wall 14.2 s
+E5_r1_f5000: f = 5000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r1_f10000: f = 10000 Hz, T = 14.0 s ... 14001 samples, wall 14.2 s
+E5_r1_f15000: f = 15000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r1_f20000: f = 20000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E4_SM_sweep_r1: f = 20000 Hz, T = 54.5 s ... 54501 samples, wall 54.8 s
+E4_SM_reverse_r1: f = 20000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E1_offset_r2: f = 20000 Hz, T = 12.0 s ... 12001 samples, wall 12.3 s
+E5_r2_f1000: f = 1000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r2_f5000: f = 5000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r2_f10000: f = 10000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r2_f15000: f = 15000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r2_f20000: f = 20000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E4_SM_sweep_r2: f = 20000 Hz, T = 54.5 s ... 54501 samples, wall 54.8 s
+E4_SM_reverse_r2: f = 20000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E1_offset_r3: f = 20000 Hz, T = 12.0 s ... 12001 samples, wall 12.3 s
+E5_r3_f1000: f = 1000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r3_f5000: f = 5000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r3_f10000: f = 10000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r3_f15000: f = 15000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E5_r3_f20000: f = 20000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+E4_SM_sweep_r3: f = 20000 Hz, T = 54.5 s ... 54501 samples, wall 54.8 s
+E4_SM_reverse_r3: f = 20000 Hz, T = 14.0 s ... 14001 samples, wall 14.3 s
+dc_auto เสร็จ
